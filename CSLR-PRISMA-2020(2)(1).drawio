@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="cslr-selection" name="Primary studies">
+    <mxGraphModel dx="1294" dy="878" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="898" pageHeight="689" background="#FFFFFF" math="0" shadow="0" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontColor=#202022;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;strokeColor=none;fillColor=none;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Selection of primary studies on vision-based CSLR" vertex="1">
+          <mxGeometry height="40" width="874" x="12" y="2" as="geometry" />
+        </mxCell>
+        <mxCell id="database-header" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;strokeColor=none;fillColor=#6C59A8;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Identification via databases" vertex="1">
+          <mxGeometry height="34" width="420" x="12" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="database-header-base" parent="database-header" style="html=1;fillColor=#6C59A8;strokeColor=none;rounded=0;movable=0;resizable=0;selectable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="10" width="420" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="other-header" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;strokeColor=none;fillColor=#939597;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Identification via other methods" vertex="1">
+          <mxGeometry height="34" width="420" x="466" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="other-header-base" parent="other-header" style="html=1;fillColor=#939597;strokeColor=none;rounded=0;movable=0;resizable=0;selectable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="10" width="420" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="openalex" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="OpenAlex database search&lt;br&gt;&amp;nbsp;&amp;nbsp;Records identified (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="78" width="420" x="12" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="citations" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#D1D3D4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Citation searching&lt;br&gt;&amp;nbsp;&amp;nbsp;References in surveys and studies (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)&lt;br&gt;&amp;nbsp;&amp;nbsp;Papers citing included studies (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="78" width="420" x="466" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="pool" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Records identified&lt;br&gt;&amp;nbsp;&amp;nbsp;All sources combined (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="58" width="420" x="12" y="217" as="geometry" />
+        </mxCell>
+        <mxCell id="duplicates" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Duplicate records removed&lt;br&gt;&amp;nbsp;&amp;nbsp;Before screening (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="58" width="420" x="466" y="217" as="geometry" />
+        </mxCell>
+        <mxCell id="screen" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Records screened&lt;br&gt;&amp;nbsp;&amp;nbsp;Title and abstract (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="58" width="420" x="12" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="excluded" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Records excluded&lt;br&gt;&amp;nbsp;&amp;nbsp;At title and abstract screening (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="58" width="420" x="466" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Reports sought for retrieval (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="42" width="420" x="12" y="397" as="geometry" />
+        </mxCell>
+        <mxCell id="missing" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Reports not retrieved (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="42" width="420" x="466" y="397" as="geometry" />
+        </mxCell>
+        <mxCell id="assess" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Full-text reports assessed for eligibility (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="58" width="420" x="12" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="reasons" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Full-text reports excluded (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)&lt;br&gt;&amp;nbsp;&amp;nbsp;Ineligible publication type or date (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)&lt;br&gt;&amp;nbsp;&amp;nbsp;No original empirical evaluation (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)&lt;br&gt;&amp;nbsp;&amp;nbsp;No valid continuous signing test (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)&lt;br&gt;&amp;nbsp;&amp;nbsp;No visual input at inference (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)&lt;br&gt;&amp;nbsp;&amp;nbsp;No sign sequence output (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)&lt;br&gt;&amp;nbsp;&amp;nbsp;No separate CSLR result (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="166" width="420" x="466" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="final" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#D1D3D4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Primary studies included in the review (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)&lt;br&gt;Reports of included studies (n =&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;)" vertex="1">
+          <mxGeometry height="58" width="420" x="12" y="579" as="geometry" />
+        </mxCell>
+        <mxCell id="openalex-pool" edge="1" parent="1" source="openalex" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#6C59A8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="pool">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pool-screen" edge="1" parent="1" source="pool" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#6C59A8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="screen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-retrieve" edge="1" parent="1" source="screen" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#6C59A8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="retrieve">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve-assess" edge="1" parent="1" source="retrieve" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#6C59A8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="assess">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assess-final" edge="1" parent="1" source="assess" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#939597;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="final">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="citations-pool" edge="1" parent="1" source="citations" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#939597;exitX=0.5;exitY=1;entryX=0.8;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="pool">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pool-duplicates" edge="1" parent="1" source="pool" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#6C59A8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="duplicates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-excluded" edge="1" parent="1" source="screen" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#6C59A8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="excluded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve-missing" edge="1" parent="1" source="retrieve" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#6C59A8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="missing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assess-reasons" edge="1" parent="1" source="assess" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=auto;endArrow=block;endFill=1;endSize=5;strokeWidth=2.2;strokeColor=#6C59A8;exitX=1;exitY=0.5;entryX=0;entryY=0.1746987951807229;exitPerimeter=0;entryPerimeter=0;" target="reasons">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
