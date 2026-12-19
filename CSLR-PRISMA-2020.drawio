@@ -19,11 +19,11 @@
         <mxCell id="other-header-base" parent="other-header" style="html=1;fillColor=#939597;strokeColor=none;rounded=0;movable=0;resizable=0;selectable=0;connectable=0;" value="" vertex="1">
           <mxGeometry height="10" width="420" y="24" as="geometry" />
         </mxCell>
-        <mxCell id="openalex" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="OpenAlex database search&lt;br&gt;&amp;nbsp;&amp;nbsp;Records identified (n = 861)" vertex="1">
-          <mxGeometry height="78" width="420" x="12" y="89" as="geometry" />
+        <mxCell id="openalex" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="OpenAlex database search&lt;br&gt;&amp;nbsp;&amp;nbsp;Records identified by R1 (n = 389)&lt;br&gt;&amp;nbsp;&amp;nbsp;Records identified by R2 (n = 223)&lt;br&gt;&amp;nbsp;&amp;nbsp;Records identified by R3 (n = 249)" vertex="1">
+          <mxGeometry height="86" width="420" x="12" y="89" as="geometry" />
         </mxCell>
         <mxCell id="citations" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#D1D3D4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Citation searching&lt;br&gt;&amp;nbsp;&amp;nbsp;References in surveys and studies (n = 0)&lt;br&gt;&amp;nbsp;&amp;nbsp;Papers citing included studies (n = 0)" vertex="1">
-          <mxGeometry height="78" width="420" x="466" y="89" as="geometry" />
+          <mxGeometry height="86" width="420" x="466" y="89" as="geometry" />
         </mxCell>
         <mxCell id="pool" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#202022;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=10;strokeColor=none;fillColor=#CEC7E4;rounded=1;absoluteArcSize=1;arcSize=20;shadow=0;" value="Records identified&lt;br&gt;&amp;nbsp;&amp;nbsp;All sources combined (n = 861)" vertex="1">
           <mxGeometry height="58" width="420" x="12" y="217" as="geometry" />
